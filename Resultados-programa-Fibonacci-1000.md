@@ -1,5 +1,9 @@
 Resultados do programa Fibonacci 1000
 
+Lógica da sequência de Fibonacci:
+
+![](https://upload.wikimedia.org/math/7/b/b/7bba764a5d0e9d339668f312723ea304.png)
+
 ![](http://diogenesjunior.com.br/c/1.png)
 
 ![](http://diogenesjunior.com.br/c/2.png)
